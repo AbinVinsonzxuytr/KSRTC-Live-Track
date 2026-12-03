@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "261619397845",
+    "project_id": "ksrtc-bus-tracker-abinn",
+    "storage_bucket": "ksrtc-bus-tracker-abinn.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:261619397845:android:0fc359dbe313652ee4de5c",
+        "android_client_info": {
+          "package_name": "com.example.ksrtc_bus_tracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCEZx-Fgq_Imjkzbzh5A363jugm-Co4q6o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
